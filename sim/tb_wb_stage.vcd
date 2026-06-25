@@ -1,0 +1,89 @@
+$date
+	Mon May 11 16:03:55 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_wb_stage $end
+$var wire 1 ! wb_we $end
+$var wire 5 " wb_rd [4:0] $end
+$var wire 32 # wb_data [31:0] $end
+$var reg 32 $ alu_result_wb [31:0] $end
+$var reg 32 % dmem_rdata_wb [31:0] $end
+$var reg 1 & mem_to_reg_wb $end
+$var reg 5 ' rd_wb_in [4:0] $end
+$var reg 1 ( reg_write_wb_in $end
+$scope module dut $end
+$var wire 32 ) alu_result_wb [31:0] $end
+$var wire 32 * dmem_rdata_wb [31:0] $end
+$var wire 1 & mem_to_reg_wb $end
+$var wire 5 + rd_wb_in [4:0] $end
+$var wire 1 ( reg_write_wb_in $end
+$var wire 5 , wb_rd [4:0] $end
+$var wire 1 ! wb_we $end
+$var wire 32 - wb_data [31:0] $end
+$upscope $end
+$scope task check $end
+$var reg 32 . e_data [31:0] $end
+$var reg 5 / e_rd [4:0] $end
+$var reg 1 0 e_we $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+10
+b1010 /
+b11011110101011011011111011101111 .
+b11011110101011011011111011101111 -
+b1010 ,
+b1010 +
+b10010001101000101011001111000 *
+b11011110101011011011111011101111 )
+1(
+b1010 '
+0&
+b10010001101000101011001111000 %
+b11011110101011011011111011101111 $
+b11011110101011011011111011101111 #
+b1010 "
+1!
+$end
+#1000
+b10010001101000101011001111000 #
+b10010001101000101011001111000 -
+b10010001101000101011001111000 .
+1&
+#2000
+00
+0!
+0(
+#3000
+b1011101011011111000000001101 #
+b1011101011011111000000001101 -
+10
+b11111 /
+b1011101011011111000000001101 .
+1!
+1(
+0&
+b11111 "
+b11111 ,
+b11111 '
+b11111 +
+b11111110111011011100000011011110 %
+b11111110111011011100000011011110 *
+b1011101011011111000000001101 $
+b1011101011011111000000001101 )
+#4000
+b11111110111011011100000011011110 #
+b11111110111011011100000011011110 -
+b11111110111011011100000011011110 .
+1&
+#5000

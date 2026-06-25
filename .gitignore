@@ -1,0 +1,22 @@
+# OpenLane generated outputs
+runs/
+
+# Logs and reports
+*.log
+*.rpt
+*.tmp
+
+# Generated physical design files
+*.gds
+*.lef
+*.def
+*.odb
+*.spef
+*.sdf
+*.lib
+*.db
+
+# Cache/temp
+__pycache__/
+.DS_Store
+*.swp
