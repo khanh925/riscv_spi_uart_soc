@@ -1,0 +1,40 @@
+
+85. Executing CHECK pass (checking for obvious problems).
+Checking module dummy_top...
+Warning: Wire dummy_top.\uart_tx is used but has no driver.
+Warning: Wire dummy_top.\spi_sclk is used but has no driver.
+Warning: Wire dummy_top.\spi_mosi is used but has no driver.
+Warning: Wire dummy_top.\spi_cs_n is used but has no driver.
+Warning: Wire dummy_top.\dbg_pc [31] is used but has no driver.
+Warning: Wire dummy_top.\dbg_pc [30] is used but has no driver.
+Warning: Wire dummy_top.\dbg_pc [29] is used but has no driver.
+Warning: Wire dummy_top.\dbg_pc [28] is used but has no driver.
+Warning: Wire dummy_top.\dbg_pc [27] is used but has no driver.
+Warning: Wire dummy_top.\dbg_pc [26] is used but has no driver.
+Warning: Wire dummy_top.\dbg_pc [25] is used but has no driver.
+Warning: Wire dummy_top.\dbg_pc [24] is used but has no driver.
+Warning: Wire dummy_top.\dbg_pc [23] is used but has no driver.
+Warning: Wire dummy_top.\dbg_pc [22] is used but has no driver.
+Warning: Wire dummy_top.\dbg_pc [21] is used but has no driver.
+Warning: Wire dummy_top.\dbg_pc [20] is used but has no driver.
+Warning: Wire dummy_top.\dbg_pc [19] is used but has no driver.
+Warning: Wire dummy_top.\dbg_pc [18] is used but has no driver.
+Warning: Wire dummy_top.\dbg_pc [17] is used but has no driver.
+Warning: Wire dummy_top.\dbg_pc [16] is used but has no driver.
+Warning: Wire dummy_top.\dbg_pc [15] is used but has no driver.
+Warning: Wire dummy_top.\dbg_pc [14] is used but has no driver.
+Warning: Wire dummy_top.\dbg_pc [13] is used but has no driver.
+Warning: Wire dummy_top.\dbg_pc [12] is used but has no driver.
+Warning: Wire dummy_top.\dbg_pc [11] is used but has no driver.
+Warning: Wire dummy_top.\dbg_pc [10] is used but has no driver.
+Warning: Wire dummy_top.\dbg_pc [9] is used but has no driver.
+Warning: Wire dummy_top.\dbg_pc [8] is used but has no driver.
+Warning: Wire dummy_top.\dbg_pc [7] is used but has no driver.
+Warning: Wire dummy_top.\dbg_pc [6] is used but has no driver.
+Warning: Wire dummy_top.\dbg_pc [5] is used but has no driver.
+Warning: Wire dummy_top.\dbg_pc [4] is used but has no driver.
+Warning: Wire dummy_top.\dbg_pc [3] is used but has no driver.
+Warning: Wire dummy_top.\dbg_pc [2] is used but has no driver.
+Warning: Wire dummy_top.\dbg_pc [1] is used but has no driver.
+Warning: Wire dummy_top.\dbg_pc [0] is used but has no driver.
+Found and reported 36 problems.
